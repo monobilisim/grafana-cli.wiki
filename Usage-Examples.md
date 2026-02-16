@@ -1,5 +1,3 @@
-# Usage Examples
-
 ## Dashboard Management
 
 ### Exporting a Dashboard

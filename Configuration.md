@@ -1,5 +1,3 @@
-# Configuration
-
 `gcli` uses a configuration file located at `~/.gcli/config.yaml`.
 
 ## Adding a Profile
